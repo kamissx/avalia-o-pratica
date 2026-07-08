@@ -4,7 +4,7 @@ import { Route, BrowserRouter, Routes } from "react-router-dom";
 import HomePage from "./pages/main";
 import Cadastro from "./pages/cadastro";
 import Vagas from "./pages/vagas";
-import Posts from "./pages/posts";
+
 
 function App(){
    return(
@@ -13,7 +13,6 @@ function App(){
            <Route  path="/" exact element = {< HomePage />}/>
            <Route  path="/registrar"  element = {< Cadastro />}/> 
            <Route path="/vagas" element={<Vagas />}/>
-           <Route path="/posts" element={<Posts/>}/>
            </Routes>
        </BrowserRouter>
    )

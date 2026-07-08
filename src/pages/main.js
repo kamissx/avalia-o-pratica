@@ -9,6 +9,7 @@ import MyHeader from "../components/header.js"
 function HomePage() {
   const [showPopUp, setShowPopUp] = useState(false);
   const [fakeToken, setFakeToken] = useState(false);
+  const [novoPost, setNovoPost] = useState("");
 
   const manipularLoginButton = (e) => {
     setShowPopUp(true)
@@ -25,10 +26,17 @@ function HomePage() {
       </header>
       <aside className="sidebar">Menu Lateral</aside>
       <main className="content">
-        <PopUp showPopUp={showPopUp} closePopUp={() => setShowPopUp(false)}>
+        <PopUp showPopUp={showPopUp} closePopUp={() => setShowPopUp(false)}></PopUp>
 
-        </PopUp>
+        <textarea
+          value={novoPost}
+          onChange={(e) => setNovoPost(e.target.value)}
+          placeholder="Digite seu post"
+        />
 
+        <button>
+          Criar Post
+        </button>
 
         {PostBox("JUJUBA", "é doce")}
         {PostBox("Frutas", "prefiro chocolate")}

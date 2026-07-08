@@ -2,7 +2,7 @@ import {Link} from "react-router-dom";
 
 function MyHeader({logedin,logout, login}){
 
-
+<a className="linkLogin" href="/login">Sign in</a>
 if (logedin){ 
 return ( <div>
 <button className="logButton" onClick={ logout } >Logout</button>
